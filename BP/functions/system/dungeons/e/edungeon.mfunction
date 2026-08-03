@@ -1,0 +1,3 @@
+tickingarea add ~50~60~50 ~-50~-2~-50 dungeonload true
+structure load mystructure:ranke_dungeon ~-11~-1~-5
+fill ~~~ ~~~ air

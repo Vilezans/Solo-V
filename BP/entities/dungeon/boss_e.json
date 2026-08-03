@@ -1,0 +1,35 @@
+{
+	"format_version": "1.13.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "vz:boss_e",
+			"is_spawnable": true,
+			"is_summonable": true
+		},
+        "component_groups": {
+            "vz:apply_despawn": { "minecraft:timer": { "time": 0.5, "looping": false, "time_down_event": { "event": "despawn" }}},
+            "vz:despawn": { "minecraft:instant_despawn": {} }
+        },
+		"components": {
+            "minecraft:timer": { "time": 0.5, "looping": true, "time_down_event": { "event": "vz:boss" }},
+            "minecraft:type_family": {"family": ["dungeon"]},
+            "minecraft:variant": {"value": 0},
+            "minecraft:collision_box": {"width": 1, "height": 1},
+            "minecraft:health": {"value": 100, "max": 100, "min": 1},
+            "minecraft:knockback_resistance": {	"value": 1},
+            "minecraft:physics": {"has_gravity": false},
+            "minecraft:pushable": {	"is_pushable": false, "is_pushable_by_piston": false},
+            "minecraft:movement": {"value": 0},
+            "minecraft:movement.basic": {}
+        },
+		"events": {
+            "vz:boss": {"queue_command": {"command": ["function system/dungeons/e/boss"]},
+                        "add": {"component_groups": ["vz:apply_despawn"]}},
+            "despawn":{             
+                        "add": {
+                            "component_groups": ["vz:despawn"]
+                                }}
+      
+        }
+	}
+}

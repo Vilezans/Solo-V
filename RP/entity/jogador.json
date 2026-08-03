@@ -1,0 +1,66 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:player",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "default": "textures/entity/steve" 
+      },
+      "geometry": {
+        "default": "geometry.player",
+        "locators": "geometry.locators"
+      },
+      "render_controllers": [
+        {
+          "controller.render.player.first_person_spectator": "variable.is_first_person && query.is_spectator"
+        },
+        {
+          "controller.render.player.third_person_spectator": "!variable.is_first_person && !variable.map_face_icon && query.is_spectator"
+        },
+        {
+          "controller.render.player.first_person": "variable.is_first_person && !query.is_spectator" 
+        },
+        {
+          "controller.render.locators_pri": "variable.is_first_person && !query.is_spectator" 
+        },
+        {
+          "controller.render.player_default": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator && query.variant == 1"
+        },
+        {
+          "controller.render.locators_ter":
+          "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        },
+        {
+          "controller.render.player.third_person": "!variable.is_first_person && !variable.map_face_icon && !query.is_spectator"
+        }],
+        "particle_effects": {
+              "dagger1": "vz:dagger1",
+              "dagger2": "vz:dagger2",
+              "dagger3": "vz:dagger3",
+              "dagger4": "vz:dagger4",
+              "dagger5": "vz:dagger5",
+              "adaggers1": "vz:adaggers1",
+              "adaggers1b": "vz:adaggers1b",
+              "adaggers1c": "vz:adaggers1c",
+              "adaggers2": "vz:adaggers2",
+              "adaggers2b": "vz:adaggers2b",
+              "adaggers2c": "vz:adaggers2c",
+              "adaggers3": "vz:adaggers3",
+              "adaggers3b": "vz:adaggers3b",
+              "adaggers3c": "vz:adaggers3c",
+              "adaggers4": "vz:adaggers4",
+              "adaggers5": "vz:adaggers5",
+              "daggers1": "vz:daggers1",
+              "daggers2": "vz:daggers2",
+              "daggers3": "vz:daggers3",
+              "daggers4": "vz:daggers4",
+              "daggers5": "vz:daggers5",
+              "daggers6": "vz:daggers6",
+              "daggers7": "vz:daggers7",
+              "daggers8": "vz:daggers8",
+              "deathblood": "vz:deathblood"
+            }
+      }
+    }
+  }

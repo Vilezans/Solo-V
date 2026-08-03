@@ -1,0 +1,41 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "vz:portalv",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "default": "textures/entity/no_model"
+      },
+      "geometry": {
+        "default": "geometry.portal"
+      },
+      "animations": {
+        "spawn": "animation.portal.transform",
+        "idle": "animation.portal.idlev",
+        "controller_spawn": "controller.animation.portal.spawn"
+      },
+      "scripts": {
+        "animate": [
+          "controller_spawn"
+        ]
+      },
+      "render_controllers": [ "controller.render.default" ],
+      "particle_effects": {
+        "portal5": "vz:portal5",
+        "portal1": "vz:portal1",
+        "portal2": "vz:portal2",
+        "portal3": "vz:portal3",
+        "portal4": "vz:portal4",
+        "portal6": "vz:portal6",
+        "portalv5": "vz:portalv5",
+        "portalv1": "vz:portalv1",
+        "portalv2": "vz:portalv2",
+        "portalv3": "vz:portalv3",
+        "portalv4": "vz:portalv4",
+        "portalv6": "vz:portalv6",
+        "portal_transform": "vz:portal_transform"
+      }
+    }
+  }
+}

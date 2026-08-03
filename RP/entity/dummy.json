@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "vz:dummy",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "default": "textures/entity/dummy"
+      },
+      "geometry": {
+        "default": "geometry.humanoid.custom"
+      },
+      "scripts": {
+        "animate": [
+          "look_at_target",
+          { "move": "query.modified_move_speed" }
+        ]
+      },
+      "animations": {
+        "look_at_target": "animation.humanoid.look_at_target.default",
+        "move": "animation.player.move"
+      },
+      "render_controllers": [ "controller.render.default" ],
+      "spawn_egg": {
+        "base_color": "#3366FF",
+        "overlay_color": "#FFFFFF"
+      }
+    }
+  }
+}

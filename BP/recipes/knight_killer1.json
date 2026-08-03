@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "vz:knight_k1_2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+  {
+    "item": "vz:knight_killer"
+  }
+],
+    "ingredients": [
+      {
+        "item": "vz:knight_killer"
+      }
+    ],
+    "result": {
+      "item": "vz:knight_killer2",
+      "count": 1
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+

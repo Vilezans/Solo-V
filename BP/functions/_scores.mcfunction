@@ -1,0 +1,15 @@
+scoreboard players remove @e[scores={move1s=1..}] move1s 1
+scoreboard players set @e[scores={move1s=..-1}] move1s 0
+scoreboard players remove @e[scores={cooldown=1..}] cooldown 1
+scoreboard players set @e[scores={cooldown=..-1}] cooldown 0
+scoreboard players remove @e[scores={iframe=1..}] iframe 1
+scoreboard players set @e[scores={iframe=..-1}] iframe 0
+scoreboard players set @e[scores={mobevent=..-1}] mobevent 0
+scoreboard players remove @e[scores={mobevent=1..}] mobevent 1
+scoreboard players set @e[scores={mobevent=0}] mobevent 72000
+scoreboard players remove @e[scores={dungeon=1..}] dungeon 1
+scoreboard players set @e[scores={dungeon=..-1}] dungeon 0
+scoreboard players remove @e[scores={respawn=1..}] respawn 1
+scoreboard players set @e[scores={respawn=..-1}] respawn 0
+scoreboard players add @e[scores={idle=1..}] idle2 1
+scoreboard players set @e[scores={idle=..0}] idle2 0

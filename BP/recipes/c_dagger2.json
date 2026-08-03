@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "vz:c_dagger1_2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+  {
+    "item": "vz:c_dagger"
+  }
+],
+    "ingredients": [
+      {
+        "item": "vz:c_dagger"
+      }
+    ],
+    "result": {
+      "item": "vz:c_dagger2",
+      "count": 1
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+

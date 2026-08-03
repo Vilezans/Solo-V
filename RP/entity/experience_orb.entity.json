@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:xp_orb",
+      "materials": {
+      "default": "entity"
+      },
+      "textures": {
+        "default": "textures/entity/no_texture"
+      },
+      "geometry": {
+        "default": "geometry.experience_orb"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "animations": {
+        "idle": "animation.experience_orb.idle"
+      },
+      "render_controllers": [
+        "controller.render.experience_orb"
+      ],
+      "particle_effects": {
+        "xp1": "vz:xp1",
+        "xp2": "vz:xp2",
+        "xp3": "vz:xp3",
+        "xp4": "vz:xp4",
+        "xp5": "vz:xp5",
+        "xp6": "vz:xp6",
+        "xp7": "vz:xp7"
+      }
+    }
+  }
+}

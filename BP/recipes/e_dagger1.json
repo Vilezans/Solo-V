@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "vz:e_dagger1_2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+  {
+    "item": "vz:e_dagger"
+  }
+],
+    "ingredients": [
+      {
+        "item": "vz:e_dagger"
+      }
+    ],
+    "result": {
+      "item": "vz:e_dagger2",
+      "count": 1
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+

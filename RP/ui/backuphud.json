@@ -1,0 +1,349 @@
+{
+  "namespace": "hud",
+  "hud":{
+    "type": "panel",
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "layer": 1,
+    "size": ["40%", "40%"],
+    "offset": [ 0, 16],
+    "controls": [
+      {
+        "back":{
+          "type": "image",
+          "texture": "textures/ui/bars/back",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - v) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana1":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana1",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana1) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana2":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana2",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana2) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana3":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana3",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana3) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana4":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana4",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana4) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana5":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana5",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana5) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana6":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana6",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana6) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana7":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana7",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana7) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana8":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana8",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana8) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana9":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana9",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana9) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "mana10":{
+          "type": "image",
+          "texture": "textures/ui/bars/mana10",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - mana10) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida1":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida1",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida1) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida2":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida2",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida2) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida3":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida3",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida3) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida4":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida4",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida4) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida5":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida5",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida5) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida6":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida6",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida6) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida7":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida7",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida7) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida8":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida8",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida8) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida9":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida9",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida9) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    },
+    {
+        "vida10":{
+          "type": "image",
+          "texture": "textures/ui/bars/vida10",
+	        "bindings": [
+		        {
+			        "binding_name": "#hud_title_text_string"
+		        },
+		        {
+			        "binding_type": "view",
+              "source_property_name": "(not((#hud_title_text_string - vida10) = #hud_title_text_string))",
+			        "target_property_name": "#visible"
+	  	      }
+ 	      ]
+      }
+    }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+	"format_version": "1.14.0",
+	"sound_definitions": {
+		"vz.dash": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/dash",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		 "vz.dj": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/dj",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		 "vz.sword": {
+      "sounds": [
+        {
+          "name": "sounds/main/sword",
+          "volume": 3
+        }
+      ],
+      "category": "hostile"
+    },
+	"vz.slice2": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/slice2",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		  "vz.slash1": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/slash1",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		  "vz.slash2": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/slash2",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		  "vz.slash3": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/slash3",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		  "vz.slash4": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/slash4",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		  "vz.slash5": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/slash5",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 },
+		 "vz.punch": {
+			"sounds": [
+				{
+					"name": "sounds/main/punch1",
+					"volume": 3
+				},
+				{
+					"name": "sounds/main/punch2",
+					"volume": 3
+				}
+			],
+			"category": "hostile"
+		},
+		"music.menu": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/main/menu",
+          "stream": true,
+          "min_distance": 999.0
+        }
+      ]
+    },
+		 "vz.parry": {
+      	"category": "player",
+      	"sounds": [
+        	{
+         	 "name": "sounds/main/parry",
+         	 "volume": 0.8,
+         	 "pitch": 1.0
+       		 }
+      		]
+   		 }
+	}
+}

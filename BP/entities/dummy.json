@@ -1,0 +1,55 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "vz:dummy",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "events": {
+      
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 100000,
+        "max": 100000
+      },
+      "minecraft:movement": {
+        "value": 0
+      },
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.1
+      },
+      "minecraft:physics": {
+				"push_towards_closest_space": true
+			},
+      "minecraft:behavior.look_at_player": {
+        "priority": 7,
+        "look_distance": 8.0,
+        "probability": 1.0
+      },
+      "minecraft:type_family": {
+        "family": ["dummy", "mob"]
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "on_damage": {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "player"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "component_groups": {
+    }
+  }
+}

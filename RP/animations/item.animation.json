@@ -1,0 +1,39 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.item.crystal2": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"rightItem": {
+					"position": [-12.17627, -11.4301, -9.06042]
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "mana",
+					"locator": "locator"
+				}
+			}
+		},
+		"animation.item.crystal2pri": {
+			"loop": true,
+			"bones": {
+				"rightItem": {
+					"rotation": [60, 0, -135],
+					"position": [-3.01173, -10.06744, 1.30418]
+				}
+			}
+		},
+		"animation.item.crystal2tri": {
+			"loop": true,
+			"bones": {
+				"rightItem": {
+					"rotation": [82.5876, -3.6332, -0.9775],
+					"position": [-0.30507, -1.85954, -2.96302],
+					"scale": 0.5
+				}
+			}
+		}
+	}
+}

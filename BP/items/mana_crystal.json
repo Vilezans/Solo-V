@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "vz:mana_crystal",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+	"minecraft:icon": {	"textures": { "default": "mana" } },
+      "minecraft:display_name": {
+        "value": "Cristal de Mana:\n§1Contém Muita Mana§8"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:use_modifiers": {
+        "use_duration": 72000,
+        "movement_modifier": 0.8
+      },
+      "minecraft:tags": { "tags": ["loot"] }
+    }
+  }
+}

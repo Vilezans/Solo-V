@@ -1,0 +1,115 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.locators",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "root",
+					"parent": "bone",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [0, 12, 0]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [0, 24, 0],
+					"locators": {
+						"heart": [2, 20, -3],
+						"sangue": [0, 18, 0]
+					}
+				},
+				{
+					"name": "head",
+					"parent": "body",
+					"pivot": [0, 24, 0],
+					"locators": {
+						"olhodireito": [-2, 28, -5],
+						"olhoesquerdo": [2, 28, -5]
+					}
+				},
+				{
+					"name": "rightArm",
+					"parent": "body",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "rightItem",
+					"parent": "rightArm",
+					"pivot": [-6, 15, 1],
+					"locators": {
+						"fester": [-5.85781, 14.05078, -21.06797],
+						"locator_sword": [-5.85781, 12.05078, -0.06797],
+						"finger_locator2": [-5.80078, 11.53516, -5.62109],
+						"sword_locator2": [-5.80078, 11.53516, -5.62109],
+						"sword_locator3": [-5.80078, 11.53516, -9.62109],
+						"sword_locator4": [-5.80078, 11.58985, -14],
+						"sword_locator5": [-5.80078, 11.69532, -17.82812],
+						"sword_locator6": [-5.80078, 12.13282, -22.05468],
+						"sword_locator7": [-5.80078, 12.5625, -26.28906],
+						"sword_locator8": [-5.80078, 13.46485, -30.28906],
+						"sword_locator9": [-5.80078, 14.87891, -33.69921],
+						"sword_locator1": [-5.80078, 11.53516, -1.62109],
+						"shardlocator": [-5.125, 10.63282, -31.83203]
+					}
+				},
+				{
+					"name": "forward_locator",
+					"parent": "bone",
+					"pivot": [0, 15, 0],
+					"locators": {
+						"forward_locator": [0, 15, 0]
+					}
+				},
+				{
+					"name": "forward_locator2",
+					"parent": "bone",
+					"pivot": [0, 15, -13],
+					"cubes": [
+						{"origin": [-0.015, 15, -13.00781], "size": [0.015, 0.015, 0.015], "uv": [6, 3]}
+					],
+					"locators": {
+						"forward_locator2": [0, 15, -13]
+					}
+				},
+				{
+					"name": "forward_locator3",
+					"parent": "bone",
+					"pivot": [0, 15, -13],
+					"cubes": [
+						{"origin": [-0.015, 15, -13.00781], "size": [0.015, 0.015, 0.015], "uv": [6, 3]}
+					],
+					"locators": {
+						"forward_locator3": [0, 15, -13]
+					}
+				},
+				{
+					"name": "forward_locator4",
+					"parent": "bone",
+					"pivot": [0, 15, -13],
+					"cubes": [
+						{"origin": [-0.015, 15, -13.00781], "size": [0.015, 0.015, 0.015], "uv": [6, 3]}
+					],
+					"locators": {
+						"forward_locator4": [0, 15, -13]
+					}
+				}
+			]
+		}
+	]
+}

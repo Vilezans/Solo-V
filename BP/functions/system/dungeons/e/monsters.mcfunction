@@ -1,0 +1,14 @@
+scoreboard players random @s chance 1 13
+execute if entity @s[scores={chance=1}] run summon skeleton
+execute if entity @s[scores={chance=2}] run summon zombie
+execute if entity @s[scores={chance=3}] run summon husk
+execute if entity @s[scores={chance=4}] run summon bogged
+execute if entity @s[scores={chance=5}] run summon stray
+execute if entity @s[scores={chance=6}] run summon phantom
+execute if entity @s[scores={chance=7}] run summon breeze
+execute if entity @s[scores={chance=8}] run summon witch
+execute if entity @s[scores={chance=9}] run summon wither_skeleton
+execute if entity @s[scores={chance=10}] run summon slime
+execute if entity @s[scores={chance=11}] run summon silverfish
+execute if entity @s[scores={chance=12}] run summon spider
+execute if entity @s[scores={chance=13}] run summon cave_spider

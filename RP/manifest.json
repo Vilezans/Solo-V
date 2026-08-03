@@ -1,0 +1,52 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"Feito por Vilezan"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "Solo-V (Re-Awakening)",
+		"description": "",
+		"min_engine_version": [
+			1,
+			26,
+			0
+		],
+		"uuid": "7869463b-de69-442a-8ab2-f42d5f82fd47",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "a4bb13d7-c493-48d0-8aed-e6ccddc1797c",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "61738cdd-fdfb-4dfb-acad-e08a32ef3e18",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

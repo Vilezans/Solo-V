@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "vz:classroll",
+      "menu_category": {
+  "category": "nature",
+  "group": "minecraft:itemGroup.name.dye"
+}
+    },
+    "components": {
+	"minecraft:icon": {	"textures": { "default": "classe" } },
+      "minecraft:display_name": {
+        "value": "Roletar Classe:"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:use_modifiers": {
+        "use_duration": 72000,
+        "movement_modifier": 0.1
+      },
+      "minecraft:tags": { "tags": ["system"] }
+    }
+  }
+}

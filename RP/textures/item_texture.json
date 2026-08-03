@@ -1,0 +1,39 @@
+{
+	"resource_pack_name": "Solo-V (Re-Awakening)",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"punhos": {
+            "textures": "textures/item/punhos"
+        },
+		"mana": {
+            "textures": "textures/item/manaitem"
+        },
+		"kasaka_dagger": {
+            "textures": "textures/item/armas/dagger/kasaka_dagger"
+        },
+		"rank": {
+            "textures": "textures/item/system/rankroll"
+        },
+		"classe": {
+            "textures": "textures/item/system/classroll"
+        },
+        "knight_killer": {
+            "textures": "textures/item/armas/dagger/knight_killer"
+        },
+        "a_dagger": {
+            "textures": "textures/item/armas/dagger/a_rank_dagger"
+        },
+        "b_dagger": {
+            "textures": "textures/item/armas/dagger/b_rank_dagger"
+        },
+        "c_dagger": {
+            "textures": "textures/item/armas/dagger/c_rank_dagger"
+        },
+        "d_dagger": {
+            "textures": "textures/item/armas/dagger/d_rank_dagger"
+        },
+        "e_dagger": {
+            "textures": "textures/item/armas/dagger/e_rank_dagger"
+        }
+	}
+}

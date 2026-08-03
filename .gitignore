@@ -1,0 +1,4 @@
+backup.log
+backup.lock
+*.tmp
+

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "equipment",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "vz:kasaka_dagger",
+              "name": "vz:itemGroup.name.daggers"
+            },
+            "items": [
+              "vz:kasaka_dagger",
+              "vz:knight_killer",
+              "vz:a_dagger",
+              "vz:b_dagger",
+              "vz:c_dagger",
+              "vz:d_dagger",
+              "vz:e_dagger"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

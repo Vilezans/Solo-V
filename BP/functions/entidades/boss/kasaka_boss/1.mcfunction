@@ -1,0 +1,3 @@
+playanimation @s animation.kasaka_boss.attack
+summon vz:destruicao ~~2~ ~~ explode5
+execute positioned ^^^7 run damage @e[r=9,type=!vz:kasaka_boss,type=!item,family=!projectile,type=!xp_orb,type=!arrow,type=!thrown_trident,type=!fireball,type=!dragon_fireball,type=!small_fireball,type=!fireworks_rocket,type=!fishing_hook,type=!splash_potion,type=!area_effect_cloud,type=!snowball,type=!egg,type=!falling_block,type=!armor_stand] 12 override entity @e[type=vz:kasaka_boss,c=1]

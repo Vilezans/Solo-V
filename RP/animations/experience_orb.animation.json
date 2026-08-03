@@ -1,0 +1,41 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.experience_orb.idle": {
+			"loop": true,
+			"animation_length": 1.25,
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "xp1",
+						"locator": "xp"
+					},
+					{
+						"effect": "xp2",
+						"locator": "xp"
+					},
+					{
+						"effect": "xp3",
+						"locator": "xp"
+					},
+					{
+						"effect": "xp4",
+						"locator": "xp"
+					},
+					{
+						"effect": "xp5",
+						"locator": "xp"
+					},
+					{
+						"effect": "xp6",
+						"locator": "xp"
+					},
+					{
+						"effect": "xp7",
+						"locator": "xp"
+					}
+				]
+			}
+		}
+	}
+}

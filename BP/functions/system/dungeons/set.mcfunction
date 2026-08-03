@@ -1,0 +1,1 @@
+execute if entity @p[tag=e_dungeon] run function system/dungeon/e/edungeon1

@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "vz:kasaka_boss",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "default": "textures/entity/kasaka_boss"
+      },
+      "geometry": {
+        "default": "geometry.kasaka_boss"
+      },
+      "animations": {
+        "idle": "animation.kasaka_boss.idle",
+        "death": "animation.kasaka_boss.death"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ],
+        "pre_animation": [
+          "variable.random = math.round(math.random(0,1));"
+        ]
+      },
+      "render_controllers": [ "controller.render.default" ],
+      "spawn_egg": {  "base_color": "#3a214f",
+        "overlay_color": "#005e02" }
+    }
+  }
+}

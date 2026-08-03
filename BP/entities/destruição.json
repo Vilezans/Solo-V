@@ -1,0 +1,475 @@
+{
+    "format_version": "1.16.100",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "vz:destruicao",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "component_groups": {
+            "block_explode": {
+                "minecraft:timer": {
+                    "time": 0.2,
+                    "looping": true,
+                    "time_down_event": {
+                        "event": "despawn"
+                    }
+                }
+            },
+            "explode": {
+                "minecraft:explode": {
+                    "knockback_scaling": 1,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 1
+                }
+            },
+            "explode_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 1,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 1
+                }
+            },
+            "explode2": {
+                "minecraft:explode": {
+                    "knockback_scaling": 2,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 2
+                }
+            },
+            "explode2_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 2,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 2
+                }
+            },
+            "explode3": {
+                "minecraft:explode": {
+                    "knockback_scaling": 3,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 3
+                }
+            },
+            "explode3_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 3,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 3
+                }
+            },
+            "explode4": {
+                "minecraft:explode": {
+                    "knockback_scaling": 4,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 4
+                }
+            },
+            "explode4_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 4,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 4
+                }
+            },
+            "explode5": {
+                "minecraft:explode": {
+                    "knockback_scaling": 5,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 5
+                }
+            },
+            "explode5_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 5,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 5
+                }
+            },
+            "explode6": {
+                "minecraft:explode": {
+                    "knockback_scaling": 6,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 6
+                }
+            },
+            "explode6_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 6,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 6
+                }
+            },
+            "explode7": {
+                "minecraft:explode": {
+                    "knockback_scaling": 7,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 7
+                }
+            },
+            "explode7_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 7,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 7
+                }
+            },
+            "explode8": {
+                "minecraft:explode": {
+                    "knockback_scaling": 8,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 8
+                }
+            },
+            "explode8_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 8,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 8
+                }
+            },
+            "explode12": {
+                "minecraft:explode": {
+                    "knockback_scaling": 12,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 12
+                }
+            },
+            "explode12_no_sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 12,
+                    "damage_scaling": 0,
+                    "sound_effect": "",
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 12
+                }
+            },
+            "fuga": {
+                "minecraft:explode": {
+                    "knockback_scaling": 12,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "causes_fire": true,
+                    "power": 20
+                }
+            },
+            "meteor": {
+                "minecraft:explode": {
+                    "knockback_scaling": 10,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "causes_fire": true,
+                    "power": 50
+                }
+            },
+            "massivo": {
+                "minecraft:explode": {
+                    "knockback_scaling": 20,
+                    "damage_scaling": 0,
+                    "destroy_affected_by_griefing": true,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "causes_fire": true,
+                    "power": 100
+                }
+            },
+            "sound": {
+                "minecraft:explode": {
+                    "knockback_scaling": 0,
+                    "damage_scaling": 0,
+                    "breaks_blocks": false,
+                    "fuse_length": 0.0,
+                    "fuse_lit": true,
+                    "power": 0.00001
+                }
+            },
+            "despawn": {
+                "minecraft:instant_despawn": {
+                }
+            }
+        },
+        "components": {
+            "minecraft:tick_world": {
+                "radius": 1
+            },
+            "minecraft:timer": {
+                "time": 0,
+                "looping": true,
+                "time_down_event": {
+                    "event": "block_explode"
+                }
+            },
+            "minecraft:type_family": {
+                "family": [
+                    "tick_despawn",
+                    "effect",
+                    "no_damage",
+                    "damage"
+                ]
+            },
+            "minecraft:damage_sensor": {
+                "triggers": [
+                    {
+                        "cause": "all",
+                        "deals_damage": false
+                    }
+                ]
+            },
+            "minecraft:scale": {
+                "value": 0
+            },
+            "minecraft:knockback_resistance": {
+                "value": 1
+            },
+            "minecraft:collision_box": {
+                "height": 0,
+                "width": 0
+            },
+            "minecraft:pushable": {
+                "is_pushable": false,
+                "is_pushable_by_piston": false
+            }
+        },
+        "events": {
+            "block_explode": {
+                "add": {
+                    "component_groups": [
+                        "block_explode"
+                    ]
+                },
+                "queue_command": {
+                    "command": [
+                        "tag @s add block_explode"
+                    ]
+                }
+            },
+            "explode": {
+                "add": {
+                    "component_groups": [
+                        "explode"
+                    ]
+                }
+            },
+            "explode_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode_no_sound"
+                    ]
+                }
+            },
+            "explode2": {
+                "add": {
+                    "component_groups": [
+                        "explode2"
+                    ]
+                }
+            },
+            "explode2_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode2_no_sound"
+                    ]
+                }
+            },
+            "explode3": {
+                "add": {
+                    "component_groups": [
+                        "explode3"
+                    ]
+                }
+            },
+            "explode3_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode3_no_sound"
+                    ]
+                }
+            },
+            "explode4": {
+                "add": {
+                    "component_groups": [
+                        "explode4"
+                    ]
+                }
+            },
+            "explode4_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode4_no_sound"
+                    ]
+                }
+            },
+            "explode5": {
+                "add": {
+                    "component_groups": [
+                        "explode5"
+                    ]
+                }
+            },
+            "explode5_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode5_no_sound"
+                    ]
+                }
+            },
+            "explode6": {
+                "add": {
+                    "component_groups": [
+                        "explode6"
+                    ]
+                }
+            },
+            "explode6_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode6_no_sound"
+                    ]
+                }
+            },
+            "explode7": {
+                "add": {
+                    "component_groups": [
+                        "explode7"
+                    ]
+                }
+            },
+            "explode7_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode7_no_sound"
+                    ]
+                }
+            },
+            "explode8": {
+                "add": {
+                    "component_groups": [
+                        "explode8"
+                    ]
+                }
+            },
+            "explode8_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode8_no_sound"
+                    ]
+                }
+            },
+            "explode12": {
+                "add": {
+                    "component_groups": [
+                        "explode12"
+                    ]
+                }
+            },
+            "explode12_no_sound": {
+                "add": {
+                    "component_groups": [
+                        "explode12_no_sound"
+                    ]
+                }
+            },
+            "fuga": {
+                "add": {
+                    "component_groups": [
+                        "fuga"
+                    ]
+                }
+            },
+            "meteor": {
+                "add": {
+                    "component_groups": [
+                        "meteor"
+                    ]
+                }
+            },
+            "massivo": {
+                "add": {
+                    "component_groups": [
+                        "massivo"
+                    ]
+                }
+            },
+            "sound": {
+                "add": {
+                    "component_groups": [
+                        "sound"
+                    ]
+                }
+            },
+            "despawn": {
+                "add": {
+                    "component_groups": [
+                        "despawn"
+                    ]
+                }
+            }
+        }
+    }
+}

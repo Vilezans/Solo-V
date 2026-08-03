@@ -1,0 +1,26 @@
+{
+  "format_version": "1.17.30",
+  "animation_controllers": {
+    "controller.animation.portal.spawn": {
+      "initial_state": "spawn",
+      "states": {
+        "spawn": {
+          "animations": [
+            "spawn"
+          ],
+          "transitions": [
+            {
+              "idle": "query.all_animations_finished"
+            }
+          ]
+        },
+        "idle": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": []
+        }
+      }
+    }
+  }
+}
